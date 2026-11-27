@@ -13,7 +13,7 @@ Async, deadline-driven **Smart Contract Security Researcher**, **Bug Bounty Tria
 - **Multi-Stack Experience:** Go (`Cosmos SDK` / unit testing), TypeScript / Node.js (SDK & EIP-712 client signing flows)
 
 #### Featured Repository
-- **[web3-security-portfolio](https://github.com/suslic21/web3-security-portfolio)** — 7 standalone Foundry PoC & stateful invariant suites + Node.js EIP-712 domain-scoping test + commercial [Mini-Audit Sample](https://github.com/suslic21/web3-security-portfolio/blob/main/docs/PUBLIC_AUDIT_SAMPLE.md) (all reproducible offline, zero live disclosures).
+- **[web3-security-portfolio](https://github.com/suslic21/web3-security-portfolio)** — 9 standalone Foundry PoC & stateful invariant suites (17 tests covering vault reentrancy, liquidation bad-debt, spot-oracle manipulation, ERC-4626/ERC-1271, and 128k stateful fuzz calls) + Node.js EIP-712 domain-scoping test + commercial [Mini-Audit Sample](https://github.com/suslic21/web3-security-portfolio/blob/main/docs/PUBLIC_AUDIT_SAMPLE.md) (all reproducible offline, zero live disclosures).
 
 #### Availability & Contact
 - **Mode:** Task-based / sprint-based contractor (audits, triage, Foundry invariant/PoC test writing)
